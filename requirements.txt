@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+openai
+python-multipart
+aiofiles
+httpx
+pytest
+pre-commit
+python-dotenv
